@@ -20,7 +20,8 @@ body {
     height: fit-content;
     padding: 100px;
     gap: 16px;
-    background-color: #FBFBFB;
+    background-color: #efecec;
+    border: 1px solid lightgoldenrodyellow;
     font-family: "IBM Plex Sans", sans-serif;
 }
 
